@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<MusicExpanded.ThemeDef>
+		<defName>ME_DS</defName>
+		<label>Music Expanded: Dead Space</label>
+		<description>Industrial dread, zero‑G unease, and catastrophic bio‑horror from Dead Space, integrated into RimWorld via Music Expanded Framework. Includes menu themes, battle tiers, and targeted incident cues for Anomaly and Odyssey.</description>
+		<iconPath>UI/Icons/DeadSpace</iconPath>
+		<tracks>
+			<!-- Ambient / Exploration -->
+			<li>ME_DS_002</li>
+			<li>ME_DS_004</li>
+			<li>ME_DS_005</li>
+			<li>ME_DS_006</li>
+			<li>ME_DS_007</li>
+			<li>ME_DS_009</li>
+			<li>ME_DS_010</li>
+			<li>ME_DS_011</li>
+			<li>ME_DS_012</li>
+			<li>ME_DS_014</li>
+
+			<!-- Main Menu / Credits -->
+			<li>ME_DS_001</li>
+			<li>ME_DS_017</li>
+
+			<!-- BattleSmall -->
+			<li>ME_DS_013</li>
+			<li>ME_DS_015</li>
+
+			<!-- BattleMedium -->
+			<li>ME_DS_003</li>
+
+			<!-- BattleLarge -->
+			<li>ME_DS_008</li>
+
+			<!-- BattleLegendary -->
+			<li>ME_DS_016</li>
+
+			<!-- Custom Cues (Anomaly) -->
+			<li>ME_DS_ANO_001</li>
+			<li>ME_DS_ANO_002</li>
+			<li>ME_DS_ANO_003</li>
+			<li>ME_DS_ANO_004</li>
+			<li>ME_DS_ANO_005</li>
+			<li>ME_DS_ANO_006</li>
+			<li>ME_DS_ANO_007</li>
+			<li>ME_DS_ANO_008</li>
+			<li>ME_DS_ANO_009</li>
+			<li>ME_DS_ANO_010</li>
+			<li>ME_DS_ANO_011</li>
+			<li>ME_DS_ANO_012</li>
+			<li>ME_DS_ANO_013</li>
+			<li>ME_DS_ANO_014</li>
+			<li>ME_DS_ANO_015</li>
+			<li>ME_DS_ANO_016</li>
+			<li>ME_DS_ANO_017</li>
+			<li>ME_DS_ANO_018</li>
+			<li>ME_DS_ANO_019</li>
+			<li>ME_DS_ANO_020</li>
+			<li>ME_DS_ANO_021</li>
+			<li>ME_DS_ANO_022</li>
+			<li>ME_DS_ANO_023</li>
+			<li>ME_DS_ANO_024</li>
+			<li>ME_DS_ANO_025</li>
+			<li>ME_DS_ANO_026</li>
+			<li>ME_DS_ANO_027</li>
+			<li>ME_DS_ANO_028</li>
+			<li>ME_DS_ANO_029</li>
+			<li>ME_DS_ANO_030</li>
+
+			<!-- Custom Cues (Odyssey) -->
+			<li>ME_DS_ODY_001</li>
+			<li>ME_DS_ODY_002</li>
+			<li>ME_DS_ODY_003</li>
+		</tracks>
+	</MusicExpanded.ThemeDef>
+</Defs>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<MusicExpanded.ThemeDef>
+		<defName>ME_DS2023</defName>
+		<label>Music Expanded: Dead Space (2023)</label>
+		<description>The USG Ishimura’s remake score integrated for RimWorld via the Music Expanded Framework — Main Menu, Credits, battle tiers, plus Anomaly and Odyssey (space-only) custom cues.</description>
+		<iconPath>UI/Icons/DeadSpace2023</iconPath>
+		<tracks>
+			<!-- Ambient Tracks (No Cue) -->
+			<li>ME_DS2023_001</li>
+			<li>ME_DS2023_003</li>
+			<li>ME_DS2023_004</li>
+			<li>ME_DS2023_006</li>
+			<li>ME_DS2023_008</li>
+			<li>ME_DS2023_009</li>
+			<li>ME_DS2023_010</li>
+			<li>ME_DS2023_011</li>
+			<li>ME_DS2023_012</li>
+			<li>ME_DS2023_014</li>
+			<li>ME_DS2023_016</li>
+			<!-- MainMenu and Credits Tracks -->
+			<li>ME_DS2023_002</li>
+			<li>ME_DS2023_015</li>
+			<!-- Battle Tracks (BattleSmall, BattleMedium, BattleLarge, BattleLegendary) -->
+			<li>ME_DS2023_017</li>
+			<li>ME_DS2023_005</li>
+			<li>ME_DS2023_007</li>
+			<li>ME_DS2023_013</li>
+			<!-- Custom Cues (DLC) - Anomaly -->
+			<li>ME_DS2023_ANO_001</li>
+			<li>ME_DS2023_ANO_002</li>
+			<li>ME_DS2023_ANO_003</li>
+			<li>ME_DS2023_ANO_004</li>
+			<li>ME_DS2023_ANO_005</li>
+			<li>ME_DS2023_ANO_006</li>
+			<li>ME_DS2023_ANO_007</li>
+			<li>ME_DS2023_ANO_008</li>
+			<li>ME_DS2023_ANO_009</li>
+			<li>ME_DS2023_ANO_010</li>
+			<li>ME_DS2023_ANO_011</li>
+			<li>ME_DS2023_ANO_012</li>
+			<li>ME_DS2023_ANO_013</li>
+			<li>ME_DS2023_ANO_014</li>
+			<li>ME_DS2023_ANO_015</li>
+			<li>ME_DS2023_ANO_016</li>
+			<li>ME_DS2023_ANO_017</li>
+			<li>ME_DS2023_ANO_018</li>
+			<li>ME_DS2023_ANO_019</li>
+			<li>ME_DS2023_ANO_020</li>
+			<li>ME_DS2023_ANO_021</li>
+			<li>ME_DS2023_ANO_022</li>
+			<li>ME_DS2023_ANO_023</li>
+			<li>ME_DS2023_ANO_024</li>
+			<li>ME_DS2023_ANO_025</li>
+			<li>ME_DS2023_ANO_026</li>
+			<li>ME_DS2023_ANO_027</li>
+			<!-- Custom Cues (DLC) - Odyssey (Space Only) -->
+			<li>ME_DS2023_ODY_001</li>
+			<li>ME_DS2023_ODY_002</li>
+			<li>ME_DS2023_ODY_003</li>
+		</tracks>
+	</MusicExpanded.ThemeDef>
+</Defs>

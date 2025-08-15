@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!-- Ambient Tracks (No Cue) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_002</defName>
+		<label>Dead Space – Welcome Aboard The U.S.G. Ishimura</label>
+		<clipPath>MusicExpanded/DeadSpace/02. Welcome Aboard The U.S.G. Ishimura</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_004</defName>
+		<label>Dead Space – Fly Me To The Aegis Seven Moon</label>
+		<clipPath>MusicExpanded/DeadSpace/04. Fly Me To The Aegis Seven Moon</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_005</defName>
+		<label>Dead Space – Severed Limbs Are Hazardous Waste</label>
+		<clipPath>MusicExpanded/DeadSpace/05. Severed Limbs Are Hazardous Waste</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_006</defName>
+		<label>Dead Space – Nicole's Farewell</label>
+		<clipPath>MusicExpanded/DeadSpace/06. Nicole's Farewell</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_007</defName>
+		<label>Dead Space – I Left My Heart In Med Lab 3</label>
+		<clipPath>MusicExpanded/DeadSpace/07. I Left My Heart In Med Lab 3</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_009</defName>
+		<label>Dead Space – Cyanide Systems Offline</label>
+		<clipPath>MusicExpanded/DeadSpace/09. Cyanide Systems Offline</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_010</defName>
+		<label>Dead Space – Entering Zero-G</label>
+		<clipPath>MusicExpanded/DeadSpace/10. Entering Zero-G</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_011</defName>
+		<label>Dead Space – I've Got You Devolving Under My Skin</label>
+		<clipPath>MusicExpanded/DeadSpace/11. I've Got You Devolving Under My Skin</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_012</defName>
+		<label>Dead Space – Manuel Survival Mode Seven</label>
+		<clipPath>MusicExpanded/DeadSpace/12. Manuel Survival Mode Seven</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_014</defName>
+		<label>Dead Space – The Cost Of Living Is On The Rise</label>
+		<clipPath>MusicExpanded/DeadSpace/14. The Cost Of Living Is On The Rise</clipPath>
+	</MusicExpanded.TrackDef>
+
+	<!-- MainMenu and Credits Tracks -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_001</defName>
+		<label>Dead Space – Dead Space Theme</label>
+		<clipPath>MusicExpanded/DeadSpace/01. Dead Space Theme</clipPath>
+		<cue>MainMenu</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_017</defName>
+		<label>Dead Space – Escape From The Planet Of The Red Marker</label>
+		<clipPath>MusicExpanded/DeadSpace/17. Escape From The Planet Of The Red Marker</clipPath>
+		<cue>Credits</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- BattleSmall -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_013</defName>
+		<label>Dead Space – Plasma Cutters Are Your Friend</label>
+		<clipPath>MusicExpanded/DeadSpace/13. Plasma Cutters Are Your Friend</clipPath>
+		<cue>BattleSmall</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_015</defName>
+		<label>Dead Space – Do Not Vomit Do Not Shout</label>
+		<clipPath>MusicExpanded/DeadSpace/15. Do Not Vomit Do Not Shout</clipPath>
+		<cue>BattleSmall</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- BattleMedium -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_003</defName>
+		<label>Dead Space – The Necromorphs Attack</label>
+		<clipPath>MusicExpanded/DeadSpace/03. The Necromorphs Attack</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- BattleLarge -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_008</defName>
+		<label>Dead Space – The Leviathan</label>
+		<clipPath>MusicExpanded/DeadSpace/08. The Leviathan</clipPath>
+		<cue>BattleLarge</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- BattleLegendary -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_016</defName>
+		<label>Dead Space – The Hive Mind</label>
+		<clipPath>MusicExpanded/DeadSpace/16. The Hive Mind</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- Custom Cues Anomaly -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_001</defName>
+		<label>Dead Space – The Necromorphs Attack</label>
+		<clipPath>MusicExpanded/DeadSpace/03. The Necromorphs Attack</clipPath>
+		<cue>Custom</cue>
+		<cueData>SmallShamblerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_002</defName>
+		<label>Dead Space – Do Not Vomit Do Not Shout</label>
+		<clipPath>MusicExpanded/DeadSpace/15. Do Not Vomit Do Not Shout</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_003</defName>
+		<label>Dead Space – Plasma Cutters Are Your Friend</label>
+		<clipPath>MusicExpanded/DeadSpace/13. Plasma Cutters Are Your Friend</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_004</defName>
+		<label>Dead Space – Cyanide Systems Offline</label>
+		<clipPath>MusicExpanded/DeadSpace/09. Cyanide Systems Offline</clipPath>
+		<cue>Custom</cue>
+		<cueData>DistressCall</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_005</defName>
+		<label>Dead Space – Clash: The Leviathan</label>
+		<clipPath>MusicExpanded/DeadSpace/08. The Leviathan</clipPath>
+		<cue>Custom</cue>
+		<cueData>GorehulkAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_006</defName>
+		<label>Dead Space – The Necromorphs Attack</label>
+		<clipPath>MusicExpanded/DeadSpace/03. The Necromorphs Attack</clipPath>
+		<cue>Custom</cue>
+		<cueData>FleshbeastAttack</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_007</defName>
+		<label>Dead Space – Do Not Vomit Do Not Shout</label>
+		<clipPath>MusicExpanded/DeadSpace/15. Do Not Vomit Do Not Shout</clipPath>
+		<cue>Custom</cue>
+		<cueData>SightstealerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_008</defName>
+		<label>Dead Space – The Necromorphs Attack</label>
+		<clipPath>MusicExpanded/DeadSpace/03. The Necromorphs Attack</clipPath>
+		<cue>Custom</cue>
+		<cueData>SightstealerArrival</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_009</defName>
+		<label>Dead Space – The Hive Mind</label>
+		<clipPath>MusicExpanded/DeadSpace/16. The Hive Mind</clipPath>
+		<cue>Custom</cue>
+		<cueData>DevourerAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_010</defName>
+		<label>Dead Space – Entering Zero-G</label>
+		<clipPath>MusicExpanded/DeadSpace/10. Entering Zero-G</clipPath>
+		<cue>Custom</cue>
+		<cueData>DevourerWaterAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_011</defName>
+		<label>Dead Space – I've Got You Devolving Under My Skin</label>
+		<clipPath>MusicExpanded/DeadSpace/11. I've Got You Devolving Under My Skin</clipPath>
+		<cue>Custom</cue>
+		<cueData>MetalHorrorImplantation</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_012</defName>
+		<label>Dead Space – Nicole's Farewell</label>
+		<clipPath>MusicExpanded/DeadSpace/06. Nicole's Farewell</clipPath>
+		<cue>Custom</cue>
+		<cueData>DeathPall</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_013</defName>
+		<label>Dead Space – Escape From The Planet Of The Red Marker</label>
+		<clipPath>MusicExpanded/DeadSpace/17. Escape From The Planet Of The Red Marker</clipPath>
+		<cue>Custom</cue>
+		<cueData>Revenant</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_014</defName>
+		<label>Dead Space – The Leviathan</label>
+		<clipPath>MusicExpanded/DeadSpace/08. The Leviathan</clipPath>
+		<cue>Custom</cue>
+		<cueData>ChimeraAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_015</defName>
+		<label>Dead Space – Do Not Vomit Do Not Shout</label>
+		<clipPath>MusicExpanded/DeadSpace/15. Do Not Vomit Do Not Shout</clipPath>
+		<cue>Custom</cue>
+		<cueData>HateChanters</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_016</defName>
+		<label>Dead Space – Dead Space Theme</label>
+		<clipPath>MusicExpanded/DeadSpace/01. Dead Space Theme</clipPath>
+		<cue>Custom</cue>
+		<cueData>PsychicRitualSiege</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_017</defName>
+		<label>Dead Space – Plasma Cutters Are Your Friend</label>
+		<clipPath>MusicExpanded/DeadSpace/13. Plasma Cutters Are Your Friend</clipPath>
+		<cue>Custom</cue>
+		<cueData>GhoulAttack</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_018</defName>
+		<label>Dead Space – Do Not Vomit Do Not Shout</label>
+		<clipPath>MusicExpanded/DeadSpace/15. Do Not Vomit Do Not Shout</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerSwarmAnimals</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_019</defName>
+		<label>Dead Space – The Chasm (Alt Atmosphere)</label>
+		<clipPath>MusicExpanded/DeadSpace/09. Cyanide Systems Offline</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoUnnaturalCorpse</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_020</defName>
+		<label>Dead Space – Entering Zero-G</label>
+		<clipPath>MusicExpanded/DeadSpace/10. Entering Zero-G</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoGoldenCube</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_021</defName>
+		<label>Dead Space – Escape From The Planet Of The Red Marker</label>
+		<clipPath>MusicExpanded/DeadSpace/17. Escape From The Planet Of The Red Marker</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoRevenantSpine</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_022</defName>
+		<label>Dead Space – Do Not Vomit Do Not Shout</label>
+		<clipPath>MusicExpanded/DeadSpace/15. Do Not Vomit Do Not Shout</clipPath>
+		<cue>Custom</cue>
+		<cueData>FrenziedAnimals</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_023</defName>
+		<label>Dead Space – The Leviathan</label>
+		<clipPath>MusicExpanded/DeadSpace/08. The Leviathan</clipPath>
+		<cue>Custom</cue>
+		<cueData>PitGate</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_024</defName>
+		<label>Dead Space – I've Got You Devolving Under My Skin</label>
+		<clipPath>MusicExpanded/DeadSpace/11. I've Got You Devolving Under My Skin</clipPath>
+		<cue>Custom</cue>
+		<cueData>FleshmassHeart</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_025</defName>
+		<label>Dead Space – Cyanide Systems Offline</label>
+		<clipPath>MusicExpanded/DeadSpace/09. Cyanide Systems Offline</clipPath>
+		<cue>Custom</cue>
+		<cueData>UnnaturalDarkness</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_026</defName>
+		<label>Dead Space – Dead Space Theme</label>
+		<clipPath>MusicExpanded/DeadSpace/01. Dead Space Theme</clipPath>
+		<cue>Custom</cue>
+		<cueData>Nociosphere</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_027</defName>
+		<label>Dead Space – I Left My Heart In Med Lab 3</label>
+		<clipPath>MusicExpanded/DeadSpace/07. I Left My Heart In Med Lab 3</clipPath>
+		<cue>Custom</cue>
+		<cueData>TwistedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_028</defName>
+		<label>Dead Space – I Left My Heart In Med Lab 3</label>
+		<clipPath>MusicExpanded/DeadSpace/07. I Left My Heart In Med Lab 3</clipPath>
+		<cue>Custom</cue>
+		<cueData>CorruptedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_029</defName>
+		<label>Dead Space – I Left My Heart In Med Lab 3</label>
+		<clipPath>MusicExpanded/DeadSpace/07. I Left My Heart In Med Lab 3</clipPath>
+		<cue>Custom</cue>
+		<cueData>WarpedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ANO_030</defName>
+		<label>Dead Space – Welcome Aboard The U.S.G. Ishimura</label>
+		<clipPath>MusicExpanded/DeadSpace/02. Welcome Aboard The U.S.G. Ishimura</clipPath>
+		<cue>Custom</cue>
+		<cueData>CreepJoinerJoin</cueData>
+	</MusicExpanded.TrackDef>
+
+	<!-- Custom Cue Odyssey -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ODY_001</defName>
+		<label>Dead Space – Entering Zero-G</label>
+		<clipPath>MusicExpanded/DeadSpace/10. Entering Zero-G</clipPath>
+		<cue>Custom</cue>
+		<cueData>OrbitalDebris</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ODY_002</defName>
+		<label>Dead Space – Dead Space Theme</label>
+		<clipPath>MusicExpanded/DeadSpace/01. Dead Space Theme</clipPath>
+		<cue>Custom</cue>
+		<cueData>Gravship</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS_ODY_003</defName>
+		<label>Dead Space – Welcome Aboard The U.S.G. Ishimura</label>
+		<clipPath>MusicExpanded/DeadSpace/02. Welcome Aboard The U.S.G. Ishimura</clipPath>
+		<cue>Custom</cue>
+		<cueData>PassengerShuttle</cueData>
+	</MusicExpanded.TrackDef>
+</Defs>

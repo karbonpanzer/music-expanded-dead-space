@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!-- Ambient Tracks (No Cue) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_001</defName>
+		<label>Dead Space (2023) – Hunger for the Stars</label>
+		<clipPath>MusicExpanded/DeadSpace2023/01. Hunger for the Stars</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_003</defName>
+		<label>Dead Space (2023) – The Dead Survive</label>
+		<clipPath>MusicExpanded/DeadSpace2023/03. The Dead Survive</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_004</defName>
+		<label>Dead Space (2023) – Zero Gravity</label>
+		<clipPath>MusicExpanded/DeadSpace2023/04. Zero Gravity</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_006</defName>
+		<label>Dead Space (2023) – Tram Station</label>
+		<clipPath>MusicExpanded/DeadSpace2023/06. Tram Station</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_008</defName>
+		<label>Dead Space (2023) – Isaac’s Hallucination</label>
+		<clipPath>MusicExpanded/DeadSpace2023/08. Isaac’s Hallucination</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_009</defName>
+		<label>Dead Space (2023) – Make Us Whole</label>
+		<clipPath>MusicExpanded/DeadSpace2023/09. Make Us Whole</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_010</defName>
+		<label>Dead Space (2023) – Corruption</label>
+		<clipPath>MusicExpanded/DeadSpace2023/10. Corruption</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_011</defName>
+		<label>Dead Space (2023) – Visions of Nicole</label>
+		<clipPath>MusicExpanded/DeadSpace2023/11. Visions of Nicole</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_012</defName>
+		<label>Dead Space (2023) – Change My Flesh</label>
+		<clipPath>MusicExpanded/DeadSpace2023/12. Change My Flesh</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_014</defName>
+		<label>Dead Space (2023) – The Hive Mind</label>
+		<clipPath>MusicExpanded/DeadSpace2023/14. The Hive Mind</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_016</defName>
+		<label>Dead Space (2023) – Nicole’s Theme (Solo Piano)</label>
+		<clipPath>MusicExpanded/DeadSpace2023/16. Nicole’s Theme (Solo Piano)</clipPath>
+	</MusicExpanded.TrackDef>
+	
+	<!-- MainMenu and Credits Tracks -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_002</defName>
+		<label>Dead Space (2023) – Main Title Theme</label>
+		<clipPath>MusicExpanded/DeadSpace2023/02. Main Title Theme</clipPath>
+		<cue>MainMenu</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_015</defName>
+		<label>Dead Space (2023) – Escape</label>
+		<clipPath>MusicExpanded/DeadSpace2023/15. Escape</clipPath>
+		<cue>Credits</cue>
+	</MusicExpanded.TrackDef>
+	
+	<!-- Battle Tracks (BattleSmall, BattleMedium, BattleLarge, BattleLegendary) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_017</defName>
+		<label>Dead Space (2023) – USG Ishimura is in Trouble</label>
+		<clipPath>MusicExpanded/DeadSpace2023/17. USG Ishimura is in Trouble</clipPath>
+		<cue>BattleSmall</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_005</defName>
+		<label>Dead Space (2023) – Reborn as One</label>
+		<clipPath>MusicExpanded/DeadSpace2023/05. Reborn as One</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_007</defName>
+		<label>Dead Space (2023) – The Leviathan</label>
+		<clipPath>MusicExpanded/DeadSpace2023/07. The Leviathan</clipPath>
+		<cue>BattleLarge</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_013</defName>
+		<label>Dead Space (2023) – Convergence is Nigh</label>
+		<clipPath>MusicExpanded/DeadSpace2023/13. Convergence is Nigh</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- Custom Cues (Anomaly) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_001</defName>
+		<label>Dead Space (2023) – USG Ishimura is in Trouble</label>
+		<clipPath>MusicExpanded/DeadSpace2023/17. USG Ishimura is in Trouble</clipPath>
+		<cue>Custom</cue>
+		<cueData>SmallShamblerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_002</defName>
+		<label>Dead Space (2023) – Make Us Whole</label>
+		<clipPath>MusicExpanded/DeadSpace2023/09. Make Us Whole</clipPath>
+		<cue>Custom</cue>
+		<cueData>PsychicRitualSiege</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_003</defName>
+		<label>Dead Space (2023) – Reborn as One</label>
+		<clipPath>MusicExpanded/DeadSpace2023/05. Reborn as One</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_004</defName>
+		<label>Dead Space (2023) – Change My Flesh</label>
+		<clipPath>MusicExpanded/DeadSpace2023/12. Change My Flesh</clipPath>
+		<cue>Custom</cue>
+		<cueData>CreepJoinerJoin</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_005</defName>
+		<label>Dead Space (2023) – Convergence is Nigh</label>
+		<clipPath>MusicExpanded/DeadSpace2023/13. Convergence is Nigh</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_006</defName>
+		<label>Dead Space (2023) – Isaac’s Hallucination</label>
+		<clipPath>MusicExpanded/DeadSpace2023/08. Isaac’s Hallucination</clipPath>
+		<cue>Custom</cue>
+		<cueData>SightstealerArrival</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_007</defName>
+		<label>Dead Space (2023) – Corruption</label>
+		<clipPath>MusicExpanded/DeadSpace2023/10. Corruption</clipPath>
+		<cue>Custom</cue>
+		<cueData>FleshbeastAttack</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_008</defName>
+		<label>Dead Space (2023) – The Hive Mind</label>
+		<clipPath>MusicExpanded/DeadSpace2023/14. The Hive Mind</clipPath>
+		<cue>Custom</cue>
+		<cueData>ChimeraAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_009</defName>
+		<label>Dead Space (2023) – Make Us Whole</label>
+		<clipPath>MusicExpanded/DeadSpace2023/09. Make Us Whole</clipPath>
+		<cue>Custom</cue>
+		<cueData>HateChanters</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_010</defName>
+		<label>Dead Space (2023) – The Leviathan</label>
+		<clipPath>MusicExpanded/DeadSpace2023/07. The Leviathan</clipPath>
+		<cue>Custom</cue>
+		<cueData>GorehulkAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_011</defName>
+		<label>Dead Space (2023) – The Hive Mind</label>
+		<clipPath>MusicExpanded/DeadSpace2023/14. The Hive Mind</clipPath>
+		<cue>Custom</cue>
+		<cueData>DevourerAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_012</defName>
+		<label>Dead Space (2023) – Visions of Nicole</label>
+		<clipPath>MusicExpanded/DeadSpace2023/11. Visions of Nicole</clipPath>
+		<cue>Custom</cue>
+		<cueData>SightstealerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_013</defName>
+		<label>Dead Space (2023) – Tram Station</label>
+		<clipPath>MusicExpanded/DeadSpace2023/06. Tram Station</clipPath>
+		<cue>Custom</cue>
+		<cueData>DevourerWaterAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_014</defName>
+		<label>Dead Space (2023) – The Dead Survive</label>
+		<clipPath>MusicExpanded/DeadSpace2023/03. The Dead Survive</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerSwarmAnimals</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_015</defName>
+		<label>Dead Space (2023) – USG Ishimura is in Trouble</label>
+		<clipPath>MusicExpanded/DeadSpace2023/17. USG Ishimura is in Trouble</clipPath>
+		<cue>Custom</cue>
+		<cueData>GhoulAttack</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_016</defName>
+		<label>Dead Space (2023) – Change My Flesh</label>
+		<clipPath>MusicExpanded/DeadSpace2023/12. Change My Flesh</clipPath>
+		<cue>Custom</cue>
+		<cueData>MetalHorrorImplantation</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_017</defName>
+		<label>Dead Space (2023) – Hunger for the Stars</label>
+		<clipPath>MusicExpanded/DeadSpace2023/01. Hunger for the Stars</clipPath>
+		<cue>Custom</cue>
+		<cueData>DeathPall</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_018</defName>
+		<label>Dead Space (2023) – The Dead Survive</label>
+		<clipPath>MusicExpanded/DeadSpace2023/03. The Dead Survive</clipPath>
+		<cue>Custom</cue>
+		<cueData>Revenant</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_019</defName>
+		<label>Dead Space (2023) – Convergence is Nigh</label>
+		<clipPath>MusicExpanded/DeadSpace2023/13. Convergence is Nigh</clipPath>
+		<cue>Custom</cue>
+		<cueData>TwistedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_020</defName>
+		<label>Dead Space (2023) – Corruption</label>
+		<clipPath>MusicExpanded/DeadSpace2023/10. Corruption</clipPath>
+		<cue>Custom</cue>
+		<cueData>CorruptedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_021</defName>
+		<label>Dead Space (2023) – Zero Gravity</label>
+		<clipPath>MusicExpanded/DeadSpace2023/04. Zero Gravity</clipPath>
+		<cue>Custom</cue>
+		<cueData>WarpedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_022</defName>
+		<label>Dead Space (2023) – Tram Station</label>
+		<clipPath>MusicExpanded/DeadSpace2023/06. Tram Station</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoUnnaturalCorpse</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_023</defName>
+		<label>Dead Space (2023) – Make Us Whole</label>
+		<clipPath>MusicExpanded/DeadSpace2023/09. Make Us Whole</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoGoldenCube</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_024</defName>
+		<label>Dead Space (2023) – Change My Flesh</label>
+		<clipPath>MusicExpanded/DeadSpace2023/12. Change My Flesh</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoRevenantSpine</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_025</defName>
+		<label>Dead Space (2023) – USG Ishimura is in Trouble</label>
+		<clipPath>MusicExpanded/DeadSpace2023/17. USG Ishimura is in Trouble</clipPath>
+		<cue>Custom</cue>
+		<cueData>FrenziedAnimals</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_026</defName>
+		<label>Dead Space (2023) – Tram Station</label>
+		<clipPath>MusicExpanded/DeadSpace2023/06. Tram Station</clipPath>
+		<cue>Custom</cue>
+		<cueData>PitGate</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ANO_027</defName>
+		<label>Dead Space (2023) – The Leviathan</label>
+		<clipPath>MusicExpanded/DeadSpace2023/07. The Leviathan</clipPath>
+		<cue>Custom</cue>
+		<cueData>FleshmassHeart</cueData>
+	</MusicExpanded.TrackDef>
+	
+	<!-- Custom Cues (Odyssey) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ODY_001</defName>
+		<label>Dead Space (2023) – Zero Gravity</label>
+		<clipPath>MusicExpanded/DeadSpace2023/04. Zero Gravity</clipPath>
+		<cue>Custom</cue>
+		<cueData>OrbitalDebris</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ODY_002</defName>
+		<label>Dead Space (2023) – Hunger for the Stars</label>
+		<clipPath>MusicExpanded/DeadSpace2023/01. Hunger for the Stars</clipPath>
+		<cue>Custom</cue>
+		<cueData>Gravship</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2023_ODY_003</defName>
+		<label>Dead Space (2023) – Tram Station</label>
+		<clipPath>MusicExpanded/DeadSpace2023/06. Tram Station</clipPath>
+		<cue>Custom</cue>
+		<cueData>PassengerShuttle</cueData>
+	</MusicExpanded.TrackDef>
+</Defs>

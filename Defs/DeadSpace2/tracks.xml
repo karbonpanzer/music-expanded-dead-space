@@ -1,0 +1,326 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!-- Ambient Tracks (No Cue) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_002</defName>
+		<label>Dead Space 2 – Padded Room With A View</label>
+		<clipPath>MusicExpanded/DeadSpace2/02. Padded Room With A View</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_004</defName>
+		<label>Dead Space 2 – The Cassini Towers</label>
+		<clipPath>MusicExpanded/DeadSpace2/04. The Cassini Towers</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_005</defName>
+		<label>Dead Space 2 – Fear Of Flying</label>
+		<clipPath>MusicExpanded/DeadSpace2/05. Fear Of Flying</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_006</defName>
+		<label>Dead Space 2 – It Had To Be Unitology</label>
+		<clipPath>MusicExpanded/DeadSpace2/06. It Had To Be Unitology</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_007</defName>
+		<label>Dead Space 2 – Isaac Get Your Gun</label>
+		<clipPath>MusicExpanded/DeadSpace2/07. Isaac Get Your Gun</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_008</defName>
+		<label>Dead Space 2 – Titan Station Elementary</label>
+		<clipPath>MusicExpanded/DeadSpace2/08. Titan Station Elementary</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_009</defName>
+		<label>Dead Space 2 – Class Dismissed</label>
+		<clipPath>MusicExpanded/DeadSpace2/09. Class Dismissed</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_010</defName>
+		<label>Dead Space 2 – East Of The Sun And West Of The Solar Array</label>
+		<clipPath>MusicExpanded/DeadSpace2/10. East Of The Sun And West Of The Solar Array</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_011</defName>
+		<label>Dead Space 2 – Administering Control</label>
+		<clipPath>MusicExpanded/DeadSpace2/11. Administering Control</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_013</defName>
+		<label>Dead Space 2 – You Go To My Head</label>
+		<clipPath>MusicExpanded/DeadSpace2/13. You Go To My Head</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_014</defName>
+		<label>Dead Space 2 – The Government Sector</label>
+		<clipPath>MusicExpanded/DeadSpace2/14. The Government Sector</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_015</defName>
+		<label>Dead Space 2 – Canonical Aside</label>
+		<clipPath>MusicExpanded/DeadSpace2/15. Canonical Aside</clipPath>
+	</MusicExpanded.TrackDef>
+	
+	<!-- MainMenu and Credits Tracks -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_001</defName>
+		<label>Dead Space 2 – Isaac, Are You There</label>
+		<clipPath>MusicExpanded/DeadSpace2/01. Isaac, Are You There</clipPath>
+		<cue>MainMenu</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_018</defName>
+		<label>Dead Space 2 – Lacrimosa</label>
+		<clipPath>MusicExpanded/DeadSpace2/18. Lacrimosa</clipPath>
+		<cue>Credits</cue>
+	</MusicExpanded.TrackDef>
+	
+	<!-- Battle Tracks (BattleSmall, BattleMedium, BattleLarge, BattleLegendary) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_003</defName>
+		<label>Dead Space 2 – Hospital Escape</label>
+		<clipPath>MusicExpanded/DeadSpace2/03. Hospital Escape</clipPath>
+		<cue>BattleSmall</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_012</defName>
+		<label>Dead Space 2 – Start Spreading The Limbs</label>
+		<clipPath>MusicExpanded/DeadSpace2/12. Start Spreading The Limbs</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_016</defName>
+		<label>Dead Space 2 – War And Pieces</label>
+		<clipPath>MusicExpanded/DeadSpace2/16. War And Pieces</clipPath>
+		<cue>BattleLarge</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_017</defName>
+		<label>Dead Space 2 – Convergence Delayed</label>
+		<clipPath>MusicExpanded/DeadSpace2/17. Convergence Delayed</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- Custom Cues (Anomaly) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_001</defName>
+		<label>Dead Space 2 – Class Dismissed</label>
+		<clipPath>MusicExpanded/DeadSpace2/09. Class Dismissed</clipPath>
+		<cue>Custom</cue>
+		<cueData>SmallShamblerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_002</defName>
+		<label>Dead Space 2 – Canonical Aside</label>
+		<clipPath>MusicExpanded/DeadSpace2/15. Canonical Aside</clipPath>
+		<cue>Custom</cue>
+		<cueData>PsychicRitualSiege</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_003</defName>
+		<label>Dead Space 2 – Start Spreading The Limbs</label>
+		<clipPath>MusicExpanded/DeadSpace2/12. Start Spreading The Limbs</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_004</defName>
+		<label>Dead Space 2 – You Go To My Head</label>
+		<clipPath>MusicExpanded/DeadSpace2/13. You Go To My Head</clipPath>
+		<cue>Custom</cue>
+		<cueData>CreepJoinerJoin</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_005</defName>
+		<label>Dead Space 2 – War And Pieces</label>
+		<clipPath>MusicExpanded/DeadSpace2/16. War And Pieces</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_006</defName>
+		<label>Dead Space 2 – Administering Control</label>
+		<clipPath>MusicExpanded/DeadSpace2/11. Administering Control</clipPath>
+		<cue>Custom</cue>
+		<cueData>SightstealerArrival</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_007</defName>
+		<label>Dead Space 2 – War And Pieces</label>
+		<clipPath>MusicExpanded/DeadSpace2/16. War And Pieces</clipPath>
+		<cue>Custom</cue>
+		<cueData>FleshbeastAttack</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_008</defName>
+		<label>Dead Space 2 – It Had To Be Unitology</label>
+		<clipPath>MusicExpanded/DeadSpace2/06. It Had To Be Unitology</clipPath>
+		<cue>Custom</cue>
+		<cueData>ChimeraAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_009</defName>
+		<label>Dead Space 2 – Canonical Aside</label>
+		<clipPath>MusicExpanded/DeadSpace2/15. Canonical Aside</clipPath>
+		<cue>Custom</cue>
+		<cueData>HateChanters</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_010</defName>
+		<label>Dead Space 2 – Convergence Delayed</label>
+		<clipPath>MusicExpanded/DeadSpace2/17. Convergence Delayed</clipPath>
+		<cue>Custom</cue>
+		<cueData>GorehulkAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_011</defName>
+		<label>Dead Space 2 – War And Pieces</label>
+		<clipPath>MusicExpanded/DeadSpace2/16. War And Pieces</clipPath>
+		<cue>Custom</cue>
+		<cueData>DevourerAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_012</defName>
+		<label>Dead Space 2 – The Government Sector</label>
+		<clipPath>MusicExpanded/DeadSpace2/14. The Government Sector</clipPath>
+		<cue>Custom</cue>
+		<cueData>SightstealerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_013</defName>
+		<label>Dead Space 2 – Administering Control</label>
+		<clipPath>MusicExpanded/DeadSpace2/11. Administering Control</clipPath>
+		<cue>Custom</cue>
+		<cueData>DevourerWaterAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_014</defName>
+		<label>Dead Space 2 – Hospital Escape</label>
+		<clipPath>MusicExpanded/DeadSpace2/03. Hospital Escape</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerSwarmAnimals</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_015</defName>
+		<label>Dead Space 2 – Hospital Escape</label>
+		<clipPath>MusicExpanded/DeadSpace2/03. Hospital Escape</clipPath>
+		<cue>Custom</cue>
+		<cueData>GhoulAttack</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_016</defName>
+		<label>Dead Space 2 – It Had To Be Unitology</label>
+		<clipPath>MusicExpanded/DeadSpace2/06. It Had To Be Unitology</clipPath>
+		<cue>Custom</cue>
+		<cueData>MetalHorrorImplantation</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_017</defName>
+		<label>Dead Space 2 – Padded Room With A View</label>
+		<clipPath>MusicExpanded/DeadSpace2/02. Padded Room With A View</clipPath>
+		<cue>Custom</cue>
+		<cueData>DeathPall</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_018</defName>
+		<label>Dead Space 2 – You Go To My Head</label>
+		<clipPath>MusicExpanded/DeadSpace2/13. You Go To My Head</clipPath>
+		<cue>Custom</cue>
+		<cueData>Revenant</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_019</defName>
+		<label>Dead Space 2 – The Cassini Towers</label>
+		<clipPath>MusicExpanded/DeadSpace2/04. The Cassini Towers</clipPath>
+		<cue>Custom</cue>
+		<cueData>TwistedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_020</defName>
+		<label>Dead Space 2 – East Of The Sun And West Of The Solar Array</label>
+		<clipPath>MusicExpanded/DeadSpace2/10. East Of The Sun And West Of The Solar Array</clipPath>
+		<cue>Custom</cue>
+		<cueData>CorruptedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_021</defName>
+		<label>Dead Space 2 – The Cassini Towers</label>
+		<clipPath>MusicExpanded/DeadSpace2/04. The Cassini Towers</clipPath>
+		<cue>Custom</cue>
+		<cueData>WarpedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_022</defName>
+		<label>Dead Space 2 – The Cassini Towers</label>
+		<clipPath>MusicExpanded/DeadSpace2/04. The Cassini Towers</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoUnnaturalCorpse</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_023</defName>
+		<label>Dead Space 2 – East Of The Sun And West Of The Solar Array</label>
+		<clipPath>MusicExpanded/DeadSpace2/10. East Of The Sun And West Of The Solar Array</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoGoldenCube</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_024</defName>
+		<label>Dead Space 2 – You Go To My Head</label>
+		<clipPath>MusicExpanded/DeadSpace2/13. You Go To My Head</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoRevenantSpine</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_025</defName>
+		<label>Dead Space 2 – Titan Station Elementary</label>
+		<clipPath>MusicExpanded/DeadSpace2/08. Titan Station Elementary</clipPath>
+		<cue>Custom</cue>
+		<cueData>FrenziedAnimals</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_026</defName>
+		<label>Dead Space 2 – Canonical Aside</label>
+		<clipPath>MusicExpanded/DeadSpace2/15. Canonical Aside</clipPath>
+		<cue>Custom</cue>
+		<cueData>PitGate</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_027</defName>
+		<label>Dead Space 2 – Start Spreading The Limbs</label>
+		<clipPath>MusicExpanded/DeadSpace2/12. Start Spreading The Limbs</clipPath>
+		<cue>Custom</cue>
+		<cueData>FleshmassHeart</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ANO_028</defName>
+		<label>Dead Space 2 – East Of The Sun And West Of The Solar Array</label>
+		<clipPath>MusicExpanded/DeadSpace2/10. East Of The Sun And West Of The Solar Array</clipPath>
+		<cue>Custom</cue>
+		<cueData>Nociosphere</cueData>
+	</MusicExpanded.TrackDef>
+	
+	<!-- Custom Cues (Odyssey) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ODY_001</defName>
+		<label>Dead Space 2 – East Of The Sun And West Of The Solar Array</label>
+		<clipPath>MusicExpanded/DeadSpace2/10. East Of The Sun And West Of The Solar Array</clipPath>
+		<cue>Custom</cue>
+		<cueData>OrbitalDebris</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ODY_002</defName>
+		<label>Dead Space 2 – Convergence Delayed</label>
+		<clipPath>MusicExpanded/DeadSpace2/17. Convergence Delayed</clipPath>
+		<cue>Custom</cue>
+		<cueData>Gravship</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS2_ODY_003</defName>
+		<label>Dead Space 2 – Fear Of Flying</label>
+		<clipPath>MusicExpanded/DeadSpace2/05. Fear Of Flying</clipPath>
+		<cue>Custom</cue>
+		<cueData>PassengerShuttle</cueData>
+	</MusicExpanded.TrackDef>
+	
+</Defs>

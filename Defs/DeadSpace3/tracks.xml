@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+	<!-- Ambient Tracks (No Cue) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_002</defName>
+		<label>Dead Space 3 – The Quick and the Dead</label>
+		<clipPath>MusicExpanded/DeadSpace3/02. The Quick and the Dead</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_003</defName>
+		<label>Dead Space 3 – A Broken Past</label>
+		<clipPath>MusicExpanded/DeadSpace3/03. A Broken Past</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_004</defName>
+		<label>Dead Space 3 – Lunar Express</label>
+		<clipPath>MusicExpanded/DeadSpace3/04. Lunar Express</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_005</defName>
+		<label>Dead Space 3 – 60 Seconds Over Tau Volantis</label>
+		<clipPath>MusicExpanded/DeadSpace3/05. 60 Seconds Over Tau Volantis</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_008</defName>
+		<label>Dead Space 3 – Vomit Comet</label>
+		<clipPath>MusicExpanded/DeadSpace3/08. Vomit Comet</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_009</defName>
+		<label>Dead Space 3 – Graffiti Speaks</label>
+		<clipPath>MusicExpanded/DeadSpace3/09. Graffiti Speaks</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_010</defName>
+		<label>Dead Space 3 – Knee Deep</label>
+		<clipPath>MusicExpanded/DeadSpace3/10. Knee Deep</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_011</defName>
+		<label>Dead Space 3 – Buckell Down</label>
+		<clipPath>MusicExpanded/DeadSpace3/11. Buckell Down</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_012</defName>
+		<label>Dead Space 3 – Apoplexia</label>
+		<clipPath>MusicExpanded/DeadSpace3/12. Apoplexia</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_013</defName>
+		<label>Dead Space 3 – In Tents</label>
+		<clipPath>MusicExpanded/DeadSpace3/13. In Tents</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_014</defName>
+		<label>Dead Space 3 – Into the Stomach</label>
+		<clipPath>MusicExpanded/DeadSpace3/14. Into the Stomach</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_015</defName>
+		<label>Dead Space 3 – The Nexus</label>
+		<clipPath>MusicExpanded/DeadSpace3/15. The Nexus</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_017</defName>
+		<label>Dead Space 3 – The Ascent</label>
+		<clipPath>MusicExpanded/DeadSpace3/17. The Ascent</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_018</defName>
+		<label>Dead Space 3 – Rosetta Suite</label>
+		<clipPath>MusicExpanded/DeadSpace3/18. Rosetta Suite</clipPath>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_019</defName>
+		<label>Dead Space 3 – Cry of the Ancients</label>
+		<clipPath>MusicExpanded/DeadSpace3/19. Cry of the Ancients</clipPath>
+	</MusicExpanded.TrackDef>
+	<!-- MainMenu and Credits Tracks -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_001</defName>
+		<label>Dead Space 3 – 200 Years Ago, On an Icy Planet...</label>
+		<clipPath>MusicExpanded/DeadSpace3/01. 200 Years Ago, On an Icy Planet...</clipPath>
+		<cue>MainMenu</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_021</defName>
+		<label>Dead Space 3 – Moon Crash</label>
+		<clipPath>MusicExpanded/DeadSpace3/21. Moon Crash</clipPath>
+		<cue>Credits</cue>
+	</MusicExpanded.TrackDef>
+	<!-- Battle Tracks (BattleSmall, BattleMedium, BattleLarge, BattleLegendary) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_007</defName>
+		<label>Dead Space 3 – Spaced Out and Frantic</label>
+		<clipPath>MusicExpanded/DeadSpace3/07. Spaced Out and Frantic</clipPath>
+		<cue>BattleSmall</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_006</defName>
+		<label>Dead Space 3 – The Fiery Room</label>
+		<clipPath>MusicExpanded/DeadSpace3/06. The Fiery Room</clipPath>
+		<cue>BattleMedium</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_016</defName>
+		<label>Dead Space 3 – Mountains of Madness</label>
+		<clipPath>MusicExpanded/DeadSpace3/16. Mountains of Madness</clipPath>
+		<cue>BattleLarge</cue>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_020</defName>
+		<label>Dead Space 3 – Convergence</label>
+		<clipPath>MusicExpanded/DeadSpace3/20. Convergence</clipPath>
+		<cue>BattleLegendary</cue>
+	</MusicExpanded.TrackDef>
+
+	<!-- Custom Cues (Anomaly) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_001</defName>
+		<label>Dead Space 3 – Into the Stomach</label>
+		<clipPath>MusicExpanded/DeadSpace3/14. Into the Stomach</clipPath>
+		<cue>Custom</cue>
+		<cueData>ChimeraAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_002</defName>
+		<label>Dead Space 3 – The Nexus</label>
+		<clipPath>MusicExpanded/DeadSpace3/15. The Nexus</clipPath>
+		<cue>Custom</cue>
+		<cueData>CorruptedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_003</defName>
+		<label>Dead Space 3 – Graffiti Speaks</label>
+		<clipPath>MusicExpanded/DeadSpace3/09. Graffiti Speaks</clipPath>
+		<cue>Custom</cue>
+		<cueData>CreepJoinerJoin</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_004</defName>
+		<label>Dead Space 3 – Apoplexia</label>
+		<clipPath>MusicExpanded/DeadSpace3/12. Apoplexia</clipPath>
+		<cue>Custom</cue>
+		<cueData>DeathPall</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_005</defName>
+		<label>Dead Space 3 – The Fiery Room</label>
+		<clipPath>MusicExpanded/DeadSpace3/06. The Fiery Room</clipPath>
+		<cue>Custom</cue>
+		<cueData>DevourerAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_006</defName>
+		<label>Dead Space 3 – Knee Deep</label>
+		<clipPath>MusicExpanded/DeadSpace3/10. Knee Deep</clipPath>
+		<cue>Custom</cue>
+		<cueData>DevourerWaterAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_007</defName>
+		<label>Dead Space 3 – Graffiti Speaks</label>
+		<clipPath>MusicExpanded/DeadSpace3/09. Graffiti Speaks</clipPath>
+		<cue>Custom</cue>
+		<cueData>DistressCall</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_008</defName>
+		<label>Dead Space 3 – Into the Stomach</label>
+		<clipPath>MusicExpanded/DeadSpace3/14. Into the Stomach</clipPath>
+		<cue>Custom</cue>
+		<cueData>FleshbeastAttack</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_009</defName>
+		<label>Dead Space 3 – Apoplexia</label>
+		<clipPath>MusicExpanded/DeadSpace3/12. Apoplexia</clipPath>
+		<cue>Custom</cue>
+		<cueData>FleshmassHeart</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_010</defName>
+		<label>Dead Space 3 – Vomit Comet</label>
+		<clipPath>MusicExpanded/DeadSpace3/08. Vomit Comet</clipPath>
+		<cue>Custom</cue>
+		<cueData>FrenziedAnimals</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_011</defName>
+		<label>Dead Space 3 – Buckell Down</label>
+		<clipPath>MusicExpanded/DeadSpace3/11. Buckell Down</clipPath>
+		<cue>Custom</cue>
+		<cueData>GhoulAttack</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_012</defName>
+		<label>Dead Space 3 – Mountains of Madness</label>
+		<clipPath>MusicExpanded/DeadSpace3/16. Mountains of Madness</clipPath>
+		<cue>Custom</cue>
+		<cueData>GorehulkAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_013</defName>
+		<label>Dead Space 3 – The Nexus</label>
+		<clipPath>MusicExpanded/DeadSpace3/15. The Nexus</clipPath>
+		<cue>Custom</cue>
+		<cueData>HateChanters</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_014</defName>
+		<label>Dead Space 3 – Apoplexia</label>
+		<clipPath>MusicExpanded/DeadSpace3/12. Apoplexia</clipPath>
+		<cue>Custom</cue>
+		<cueData>MetalHorrorImplantation</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_015</defName>
+		<label>Dead Space 3 – Rosetta Suite</label>
+		<clipPath>MusicExpanded/DeadSpace3/18. Rosetta Suite</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoGoldenCube</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_016</defName>
+		<label>Dead Space 3 – Cry of the Ancients</label>
+		<clipPath>MusicExpanded/DeadSpace3/19. Cry of the Ancients</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoRevenantSpine</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_017</defName>
+		<label>Dead Space 3 – Graffiti Speaks</label>
+		<clipPath>MusicExpanded/DeadSpace3/09. Graffiti Speaks</clipPath>
+		<cue>Custom</cue>
+		<cueData>MysteriousCargoUnnaturalCorpse</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_018</defName>
+		<label>Dead Space 3 – 60 Seconds Over Tau Volantis</label>
+		<clipPath>MusicExpanded/DeadSpace3/05. 60 Seconds Over Tau Volantis</clipPath>
+		<cue>Custom</cue>
+		<cueData>Nociosphere</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_019</defName>
+		<label>Dead Space 3 – A Broken Past</label>
+		<clipPath>MusicExpanded/DeadSpace3/03. A Broken Past</clipPath>
+		<cue>Custom</cue>
+		<cueData>PitGate</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_020</defName>
+		<label>Dead Space 3 – Apoplexia</label>
+		<clipPath>MusicExpanded/DeadSpace3/12. Apoplexia</clipPath>
+		<cue>Custom</cue>
+		<cueData>PsychicRitualSiege</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_021</defName>
+		<label>Dead Space 3 – Apoplexia</label>
+		<clipPath>MusicExpanded/DeadSpace3/12. Apoplexia</clipPath>
+		<cue>Custom</cue>
+		<cueData>Revenant</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_022</defName>
+		<label>Dead Space 3 – The Fiery Room</label>
+		<clipPath>MusicExpanded/DeadSpace3/06. The Fiery Room</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerAssault</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_023</defName>
+		<label>Dead Space 3 – Spaced Out and Frantic</label>
+		<clipPath>MusicExpanded/DeadSpace3/07. Spaced Out and Frantic</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_024</defName>
+		<label>Dead Space 3 – Vomit Comet</label>
+		<clipPath>MusicExpanded/DeadSpace3/08. Vomit Comet</clipPath>
+		<cue>Custom</cue>
+		<cueData>ShamblerSwarmAnimals</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_025</defName>
+		<label>Dead Space 3 – The Fiery Room</label>
+		<clipPath>MusicExpanded/DeadSpace3/06. The Fiery Room</clipPath>
+		<cue>Custom</cue>
+		<cueData>SightstealerArrival</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_026</defName>
+		<label>Dead Space 3 – Spaced Out and Frantic</label>
+		<clipPath>MusicExpanded/DeadSpace3/07. Spaced Out and Frantic</clipPath>
+		<cue>Custom</cue>
+		<cueData>SightstealerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_027</defName>
+		<label>Dead Space 3 – Spaced Out and Frantic</label>
+		<clipPath>MusicExpanded/DeadSpace3/07. Spaced Out and Frantic</clipPath>
+		<cue>Custom</cue>
+		<cueData>SmallShamblerSwarm</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_028</defName>
+		<label>Dead Space 3 – The Nexus</label>
+		<clipPath>MusicExpanded/DeadSpace3/15. The Nexus</clipPath>
+		<cue>Custom</cue>
+		<cueData>TwistedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_029</defName>
+		<label>Dead Space 3 – 200 Years Ago, On an Icy Planet...</label>
+		<clipPath>MusicExpanded/DeadSpace3/01. 200 Years Ago, On an Icy Planet...</clipPath>
+		<cue>Custom</cue>
+		<cueData>UnnaturalDarkness</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ANO_030</defName>
+		<label>Dead Space 3 – The Nexus</label>
+		<clipPath>MusicExpanded/DeadSpace3/15. The Nexus</clipPath>
+		<cue>Custom</cue>
+		<cueData>WarpedObelisk</cueData>
+	</MusicExpanded.TrackDef>
+	
+	<!-- Custom Cues (Odyssey) -->
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ODY_001</defName>
+		<label>Dead Space 3 – 60 Seconds Over Tau Volantis</label>
+		<clipPath>MusicExpanded/DeadSpace3/05. 60 Seconds Over Tau Volantis</clipPath>
+		<cue>Custom</cue>
+		<cueData>OrbitalDebris</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ODY_002</defName>
+		<label>Dead Space 3 – Moon Crash</label>
+		<clipPath>MusicExpanded/DeadSpace3/21. Moon Crash</clipPath>
+		<cue>Custom</cue>
+		<cueData>Gravship</cueData>
+	</MusicExpanded.TrackDef>
+	<MusicExpanded.TrackDef>
+		<defName>ME_DS3_ODY_003</defName>
+		<label>Dead Space 3 – Lunar Express</label>
+		<clipPath>MusicExpanded/DeadSpace3/04. Lunar Express</clipPath>
+		<cue>Custom</cue>
+		<cueData>PassengerShuttle</cueData>
+	</MusicExpanded.TrackDef>
+</Defs>
